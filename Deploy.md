@@ -12,12 +12,14 @@ apt-get upgrade
 apt-get remove apache2
 apt-get install nano mc git
 ```
-2.2 Создаем нового пользователя.
+2.2 Создаем нового пользователя и дадим ему права
 ```bash
 adduser <user>
-```
-2.3 Даем ему права.
-```bash
 usermod -G sudo,www-data,adm <user>
 ```
+2.3 Разберемся с ключами.
+```bash
+ssh-keygen
+```
+
 
