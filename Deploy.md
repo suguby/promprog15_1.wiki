@@ -5,7 +5,9 @@
 1. Ubuntu Server 14.04
 
 ### Шаг 2: Подготовительные работы.
+2.1 тут все понятно.
 ```bash
 apt-get update
 apt-get upgrade
 ```
+
