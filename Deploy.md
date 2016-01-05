@@ -3,3 +3,9 @@
 
 ### Шаг 1: Выбор ОС.
 1. Ubuntu Server 14.04
+
+### Шаг 2: Подготовительные работы.
+```bash
+apt-get update
+apt-get upgrade
+```
