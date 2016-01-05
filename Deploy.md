@@ -5,13 +5,18 @@
 1.1 Ubuntu Server 14.04
 
 ### Шаг 2: Подготовительные работы.
-2.1 тут все понятно.
+2.1 Обнрвояемся и удалем апач, которым нас одаривает хостинг (касается x5x)
 ```bash
 apt-get update
 apt-get upgrade
+apt-get remove apache2
 ```
 2.2 Создаем нового пользователя.
 ```bash
 adduser <user>
+```
+2.3 Даем ему права.
+```bash
+usermod -G sudo,www-data,adm <user>
 ```
 
