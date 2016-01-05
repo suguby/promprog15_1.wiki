@@ -21,5 +21,5 @@ usermod -G sudo,www-data,adm <user>
 ```bash
 ssh-keygen
 ```
-
+Далее копируем ключ из ~/.ssh/id_rsa.pub в настройки репозитория и копируем свой в ~/.ssh/authorized_keys
 
