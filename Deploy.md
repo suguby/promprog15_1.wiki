@@ -23,4 +23,9 @@ ssh-keygen
 ```
 
 Далее копируем ключ из ~/.ssh/id_rsa.pub в настройки репозитория и копируем свой в ~/.ssh/authorized_keys, заходим под пользовтелем и дальше выполняем все в нем (в нем тоже можно повторить операцию с ключами, тут уже как нравиться и как будете действовать в дальнейшем). 
+2.4 Установка пакетов.
+```bash
+sudo apt-get install build-essential python-dev libpcre3 libpcre3-dev python3-pip git mc libpq-dev python-dev postgresql postgresql-contrib
+```
+
 
