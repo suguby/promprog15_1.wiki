@@ -58,5 +58,17 @@ createuser -P your_db_user
 psql
 postgres=# GRANT ALL PRIVILEGES ON DATABASE yout_blog_db TO your_db_user;
 ```
-
+идем в settings.py и прописываем нашу бд
+`
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+        'NAME': 'your_db',
+        'USER': 'your_db_user',
+        'PASSWORD': 'password',
+        'HOST': 'localhost',
+        'PORT': '',
+    }
+}
+`
 
