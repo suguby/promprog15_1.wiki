@@ -55,6 +55,8 @@ source ~/<proj>/venv/<proj>/bin/activate
 sudo su - postgres
 createdb your_db
 createuser -P your_db_user
+psql
+postgres=# GRANT ALL PRIVILEGES ON DATABASE yout_blog_db TO your_db_user;
 ```
 
 
