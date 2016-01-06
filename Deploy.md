@@ -52,6 +52,7 @@ source ~/<proj>/venv/<proj>/bin/activate
 
 3.3 Настройка БД
 ```bash
+pip install psycopg2 
 sudo su - postgres
 createdb your_db
 createuser -P your_db_user
