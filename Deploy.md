@@ -128,3 +128,8 @@ sudo service nginx restart
 если все хорошо, должны увидеть [OK]
 
 4.2 uWSGI.
+
+```bash
+sudo pip install uwsgi
+touch /home/mcsu/mcsu/conf/uwsgi.ini
+```
