@@ -42,10 +42,10 @@ sudo python get-pip.py
 ```bash
 git clone git@bitbucket.org:<bitbucket_user>/<project>.git
 ```
-3.2 Настройка виртуального окружения
+3.2 Настройка виртуального окружения (файлы положим в каталог venv -> название проекта)
 ```bash
 sudo pip install --upgrade virtualenv
-virtualenv -p /usr/bin/python3.4 ~/<proj>/venv/
+virtualenv -p /usr/bin/python3.4 ~/<proj>/venv/<proj>
 ```
 
 
