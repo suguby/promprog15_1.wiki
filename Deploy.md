@@ -121,7 +121,7 @@ server {
 mkdir /path/to/project/extra/media
 mkdir /path/to/project/extra/static
 touch /path/to/project/conf/uwsgi_params
-touch /path/to/project/extra/mcsu.sock
+touch /path/to/project/extra/<proj>.sock
 sudo ln -s /path/to/project/nginx.conf /etc/nginx/sites-enabled/
 sudo service nginx restart
 ```
@@ -131,5 +131,20 @@ sudo service nginx restart
 
 ```bash
 sudo pip install uwsgi
-touch /home/mcsu/mcsu/conf/uwsgi.ini
+touch /path/to/project/conf/uwsgi.ini
+```
+в uwsgi.ini пишем конфиг
+```
+[uwsgi]
+chdir           = /path/to/project/
+module          = <proj>.wsgi:application
+home            = /path/to/project/venv/<proj>
+master          = True
+processes       = 4
+socket          = /path/to/project/extra/<proj>.sock
+vacuum          = True
+uid             = <proj>
+gid             = <proj>
+daemonize       = /path/to/project/extra/uwsgi.log
+touch-reload    = /path/to/project/extra/uwsgi.reload
 ```
