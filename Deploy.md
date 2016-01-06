@@ -37,4 +37,15 @@ wget https://raw.github.com/pypa/pip/master/contrib/get-pip.py
 sudo python get-pip.py
 ```
 
+### Шаг 3: Настройка проекта.
+3.1 Скачиваем проект из репозитория
+```bash
+git clone git@bitbucket.org:<bitbucket_user>/<project>.git
+```
+3.2 Настройка виртуального окружения
+```bash
+sudo pip install --upgrade virtualenv
+virtualenv -p /usr/bin/python3.4 ~/<proj>/venv/
+```
+
 
