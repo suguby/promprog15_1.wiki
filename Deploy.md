@@ -171,3 +171,5 @@ LOGGING = {
     },
 }
 ```
+
+в `/etc/rc.local` пишем `/usr/local/bin/uwsgi --ini /path/to/project/uwsgi.ini`
