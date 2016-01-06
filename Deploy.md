@@ -84,7 +84,11 @@ DATABASES = {
 ### Шаг 4: Настройка Nginx и uWSGI.
 4.1 Nginx.
 ```bash
+sudo apt-get install nginx
 mkdir conf
 mkdir extra
+cd conf
+nano nginx.conf
 ```
+в `nginx.conf` прописываем наш конфиг
 
