@@ -118,6 +118,8 @@ server {
 ```
 далее создаем ярлык, папкиб файлы и перезапускаем сервер
 ```bash
+mkdir /path/to/project/extra/media
+mkdir /path/to/project/extra/static
 touch /path/to/project/conf/uwsgi_params
 touch /path/to/project/extra/mcsu.sock
 sudo ln -s /path/to/project/nginx.conf /etc/nginx/sites-enabled/
@@ -125,4 +127,4 @@ sudo service nginx restart
 ```
 если все хорошо, должны увидеть [OK]
 
-
+4.2 uWSGI.
