@@ -91,4 +91,29 @@ cd conf
 nano nginx.conf
 ```
 в `nginx.conf` прописываем наш конфиг
+```
+upstream django {
+    server unix:///home/<user>/<proj>/extra/mcsu.sock;
+}
+server {
+    # the port your site will be served on
+    listen      80;
+    # the domain name it will serve for
+    server_name 000.000.000.000;
+    charset     utf-8;
+    # max upload size
+    client_max_body_size 75M;
+    # Django media
+    location /media  {
+        alias /home/<user>/<proj>/extra/media;
+    }
+    location /static {
+        alias /home/<user>/<proj>/extra/static;
+    }
+    location / {
+        uwsgi_pass  django;
+        include     /home/<user>/<proj>/conf/uwsgi_params;
+    }
+}
+```
 
