@@ -124,7 +124,7 @@ sudo service nginx restart
 4.2 uWSGI.
 
 ```bash
-sudo pip install uwsgi
+pip3 install uwsgi (под root)
 touch /path/to/project/conf/uwsgi.ini
 touch /path/to/project/extra/uwsgi.log
 touch /path/to/project/extra/uwsgi.reload
