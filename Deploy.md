@@ -132,6 +132,10 @@ sudo service nginx restart
 ```bash
 sudo pip install uwsgi
 touch /path/to/project/conf/uwsgi.ini
+touch /path/to/project/extra/uwsgi.log
+touch /path/to/project/extra/uwsgi.reload
+cd /path/to/project/conf/
+wget https://raw.githubusercontent.com/nginx/nginx/master/conf/uwsgi_params 
 ```
 в uwsgi.ini пишем конфиг
 ```
