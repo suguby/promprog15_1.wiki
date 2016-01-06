@@ -50,4 +50,11 @@ source ~/<proj>/venv/<proj>/bin/activate
 ```
 в случае успеха увидим название окружения в строке.
 
+3.3 Настройка БД
+```bash
+sudo su - postgres
+createdb your_db
+createuser -P your_db_user
+```
+
 
