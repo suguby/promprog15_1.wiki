@@ -31,4 +31,10 @@ sudo apt-get install build-essential python-dev libpcre3  libpcre3-dev
 sudo apt-get install python3-pip libpq-dev python-dev postgresql postgresql-contrib
 ```
 
+2.5 Установка PIP (в коробке его не оказалось)
+```bash
+wget https://raw.github.com/pypa/pip/master/contrib/get-pip.py
+sudo python get-pip.py
+```
+
 
