@@ -146,3 +146,28 @@ gid             = <proj>
 daemonize       = /path/to/project/extra/uwsgi.log
 touch-reload    = /path/to/project/extra/uwsgi.reload
 ```
+```bash
+touch /path/to/project/extra/django.log
+```
+в сетингах ставим `DEBUG = True`
+дописываем 
+```
+LOGGING = {
+    'version': 1,
+    'disable_existing_loggers': False,
+    'handlers': {
+        'file': {
+            'level': 'DEBUG',
+            'class': 'logging.FileHandler',
+            'filename': os.path.join('extra','django.log'),
+        },
+    },
+    'loggers': {
+        'django': {
+            'handlers': ['file'],
+            'level': 'DEBUG',
+            'propagate': True,
+        },
+    },
+}
+```
