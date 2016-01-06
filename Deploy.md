@@ -47,6 +47,7 @@ git clone git@bitbucket.org:<bitbucket_user>/<project>.git
 sudo pip install --upgrade virtualenv
 virtualenv -p /usr/bin/python3.4 ~/<proj>/venv/<proj>
 source ~/<proj>/venv/<proj>/bin/activate
+pip install -r requirements.txt
 ```
 в случае успеха увидим название окружения в строке.
 
