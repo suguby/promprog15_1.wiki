@@ -121,7 +121,8 @@ server {
 touch /path/to/project/conf/uwsgi_params
 touch /path/to/project/extra/mcsu.sock
 sudo ln -s /path/to/project/nginx.conf /etc/nginx/sites-enabled/
-service nginx restart
+sudo service nginx restart
 ```
+если все хорошо, должны увидеть [OK]
 
 
