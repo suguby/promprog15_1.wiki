@@ -116,4 +116,10 @@ server {
     }
 }
 ```
+далее создаем ярлык и перезапускаем сервер
+```bash
+ln -s /path/to/project/nginx.conf /etc/nginx/sites-enabled/
+service nginx restart
+```
+
 
