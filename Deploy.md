@@ -118,6 +118,7 @@ server {
 ```
 далее создаем ярлык, папкиб файлы и перезапускаем сервер
 ```bash
+touch /path/to/project/conf/uwsgi_params
 touch /path/to/project/extra/mcsu.sock
 sudo ln -s /path/to/project/nginx.conf /etc/nginx/sites-enabled/
 service nginx restart
