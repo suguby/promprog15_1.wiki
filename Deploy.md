@@ -172,4 +172,6 @@ LOGGING = {
 }
 ```
 
-в `/etc/rc.local` пишем `/usr/local/bin/uwsgi --ini /path/to/project/uwsgi.ini`
+в `/etc/rc.local` пишем `/usr/local/bin/uwsgi --ini /path/to/project/uwsgi.ini` что бы при рестарте uwsgi стартовал самостоятельно.
+
+4.3 STATIC, MEDIA.
