@@ -87,7 +87,7 @@ nano nginx.conf
 в `nginx.conf` прописываем наш конфиг
 ```
 upstream django {
-    server unix:///home/<user>/<proj>/extra/mcsu.sock;
+    server unix:///home/<user>/<proj>/extra/<proj>.sock;
 }
 server {
     # the port your site will be served on
